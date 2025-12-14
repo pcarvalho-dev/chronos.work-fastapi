@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Bem-vindo ao Chronos.work{% endblock %}
+
+{% block content %}
+<h2>Olá, {{ name }}! 👋</h2>
+
+<p>Seja bem-vindo ao <strong>Chronos.work</strong>, sua plataforma de gestão de ponto eletrônico!</p>
+
+<p>Sua conta de gestor foi criada com sucesso e você já pode começar a usar o sistema.</p>
+
+<div class="info-box">
+    <strong>Próximos passos:</strong>
+    <ul>
+        <li>✅ Acesse sua conta e complete seu perfil</li>
+        <li>📝 Configure as informações da sua empresa</li>
+        <li>👥 Comece a convidar seus colaboradores</li>
+        <li>⏱️ Gerencie o ponto da sua equipe</li>
+    </ul>
+</div>
+
+<a href="{{ frontend_url }}/dashboard" class="button">Acessar Dashboard</a>
+
+<p>Se você tiver alguma dúvida, nossa equipe de suporte está sempre disponível para ajudar.</p>
+
+<p>Bom trabalho!<br>
+<strong>Equipe Chronos.work</strong></p>
+{% endblock %}

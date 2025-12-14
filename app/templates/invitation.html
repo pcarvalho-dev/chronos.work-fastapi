@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Convite - {{ company_name }}{% endblock %}
+
+{% block content %}
+<h2>Olá{% if name %}, {{ name }}{% endif %}! 👋</h2>
+
+<p>Você foi convidado para fazer parte da equipe da <strong>{{ company_name }}</strong> no Chronos.work!</p>
+
+{% if position %}
+<p>Você foi convidado para a posição de: <strong>{{ position }}</strong></p>
+{% endif %}
+
+<p>Para aceitar o convite e criar sua conta, use o código abaixo:</p>
+
+<div class="code">{{ invitation_code }}</div>
+
+<p>Ou clique no botão para se cadastrar diretamente:</p>
+
+<a href="{{ registration_link }}" class="button">Criar Minha Conta</a>
+
+<div class="info-box">
+    <strong>Próximos passos:</strong>
+    <ol>
+        <li>Clique no botão acima ou use o código de convite</li>
+        <li>Preencha seus dados cadastrais</li>
+        <li>Aguarde a aprovação do gestor</li>
+        <li>Comece a registrar seu ponto!</li>
+    </ol>
+</div>
+
+<p><strong>⚠️ Atenção:</strong> Este convite expira em 7 dias e pode ser usado apenas uma vez.</p>
+
+<p>Bem-vindo à equipe!<br>
+<strong>Equipe Chronos.work</strong></p>
+{% endblock %}

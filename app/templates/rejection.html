@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Atualização sobre seu Cadastro{% endblock %}
+
+{% block content %}
+<h2>Olá, {{ name }}!</h2>
+
+<p>Informamos que seu cadastro no Chronos.work não foi aprovado pelo gestor.</p>
+
+{% if reason %}
+<div class="info-box">
+    <strong>Motivo:</strong>
+    <p style="margin-top: 10px;">{{ reason }}</p>
+</div>
+{% endif %}
+
+<p><strong>O que você pode fazer:</strong></p>
+<ul>
+    <li>Entre em contato com o gestor da empresa para esclarecimentos</li>
+    <li>Verifique se há algum problema com os dados cadastrados</li>
+    <li>Se for o caso, solicite um novo convite e cadastre-se novamente</li>
+</ul>
+
+<p>Se você acredita que houve algum engano ou precisa de mais informações, recomendamos entrar em contato diretamente com o gestor da empresa.</p>
+
+<p>Nossa equipe de suporte também está disponível para ajudar caso você precise de assistência.</p>
+
+<p>Atenciosamente,<br>
+<strong>Equipe Chronos.work</strong></p>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Cadastro Aprovado!{% endblock %}
+
+{% block content %}
+<h2>Parabéns, {{ name }}! 🎉</h2>
+
+<p>Temos uma ótima notícia: <strong>seu cadastro foi aprovado!</strong></p>
+
+<p>Você agora faz parte oficialmente da equipe da <strong>{{ company_name }}</strong> no Chronos.work.</p>
+
+<div class="info-box">
+    <strong>✅ Sua conta está ativa!</strong>
+    <p style="margin-top: 10px;">Você já pode fazer login e começar a usar o sistema de ponto eletrônico.</p>
+</div>
+
+<a href="{{ login_link }}" class="button">Fazer Login Agora</a>
+
+<p><strong>O que você pode fazer agora:</strong></p>
+<ul>
+    <li>⏱️ Registrar seu ponto (check-in e check-out)</li>
+    <li>📊 Visualizar seu histórico de pontos</li>
+    <li>👤 Atualizar seu perfil e foto</li>
+    <li>📱 Acessar pelo celular ou computador</li>
+</ul>
+
+<p><strong>Dica:</strong> Complete seu perfil com todas as informações para facilitar a gestão e comunicação com a equipe!</p>
+
+<p>Seja bem-vindo à equipe!<br>
+<strong>Equipe Chronos.work</strong></p>
+{% endblock %}
